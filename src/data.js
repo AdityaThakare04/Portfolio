@@ -17,7 +17,11 @@ export const projects = [
 export const timeline = [
     ['Education', 'BCA', 'Sandip University, 2026'],
     ['Education', 'MCA', 'SPS MBA Institute, currently pursuing'],
-    ['Certification', '[Certificate name]', '[Issuer, year]'],
+    ['Certification', 'Developing Front-End Apps with React', 'Coursera(IBM), 15-12-2025'],
+    ['Certification', 'Introduction to Software Engineering', 'Coursera(IBM), 23-7-2025'],
+    ['Certification', 'Front-End Web Development', 'Reliance Foundation, 14-8-2025'],
+    ['Certification', 'Introduction to Generative AI', 'Coursera(Google Cloud), 6-10-2025'],
+    
     ['Learning journey', 'Web development to data analytics', 'HTML and JavaScript, then MERN, Python and Power BI.'],
     ['Experience', '[Role or internship]', '[Company, dates, what you delivered]']]
 export const services = [
