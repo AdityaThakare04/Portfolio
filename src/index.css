@@ -1,0 +1,10 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-[#08070d] text-zinc-300 font-s overflow-x-hidden}
+h1,h2,h3{@apply font-d text-white}
+.glass{@apply border border-white/10 bg-white/5 backdrop-blur-xl rounded-2xl}
+.grad{@apply bg-gradient-to-r from-violet-400 via-fuchsia-400 to-sky-400 bg-clip-text text-transparent}
+.field{@apply w-full glass px-4 py-3 outline-none focus:border-violet-400}
+.ring-spin{background:conic-gradient(#a855f7,#3b82f6,#ec4899,#a855f7);animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+@media (pointer:fine) and (prefers-reduced-motion:no-preference){*{cursor:none!important}}
+@media (prefers-reduced-motion:reduce){.ring-spin{animation:none}}
