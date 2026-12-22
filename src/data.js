@@ -1,10 +1,10 @@
 export const profile = { email: 'adityathakare571@gmail.com', linkedin: 'https://www.linkedin.com/in/aditya-thakare-7ba561281/', github: 'https://github.com/AdityaThakare04' }
-export const roles = ['React.js Developer', 'MERN Stack Developer', 'Data Analyst', 'Python Developer']
+export const roles = ['React.js Developer', 'MERN Stack Developer', 'Data Analyst', 'Python Developer', 'Power BI Developer', 'Frontend Developer']
 export const skills = {
     Frontend: { HTML5: 90, CSS3: 85, JavaScript: 80, 'React.js': 80, 'Tailwind CSS': 80, Bootstrap: 75 },
-    Backend: { 'Node.js': 75, 'Express.js': 75, Python: 80, Flask: 65 },
-    Database: { MongoDB: 75, MySQL: 75, SQL: 80 },
-    'Data analytics': { 'Advanced Excel': 85, 'Power BI': 80, NumPy: 75, Pandas: 80, Matplotlib: 75, Seaborn: 70 },
+    Backend: { 'Node.js': 70, 'Express.js': 70, Python: 80,  },
+    Database: { MongoDB: 80, MySQL: 75, SQL: 80 },
+    'Data analytics': { 'Advanced Excel': 85, 'Power BI': 85, NumPy: 75, Pandas: 80, Matplotlib: 75, Seaborn: 70 },
     Tools: { Git: 80, GitHub: 80, 'VS Code': 90 }
 }
 const p = (name, stack, desc, tags) => ({ name, stack, desc, tags, live: '#', repo: '#', image: '' })
