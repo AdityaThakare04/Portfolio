@@ -21,9 +21,9 @@ export const timeline = [
     ['Certification', 'Introduction to Software Engineering', 'Coursera(IBM), 23-7-2025'],
     ['Certification', 'Front-End Web Development', 'Reliance Foundation, 14-8-2025'],
     ['Certification', 'Introduction to Generative AI', 'Coursera(Google Cloud), 6-10-2025'],
-    
-    ['Learning journey', 'Web development to data analytics', 'HTML and JavaScript, then MERN, Python and Power BI.'],
-    ['Experience', '[Role or internship]', '[Company, dates, what you delivered]']]
+     ['Certification', 'Data Analysis in Power Bi', 'Udemy, 17-1-2026'],
+    // ['Learning journey', 'Web development to data analytics', 'HTML and JavaScript, then MERN, Python and Power BI.'],
+    ['Experience', 'MERN Stack Developer Intern', 'Codec Technologies Pvt. Ltd., (Sep 2025),  Worked with MongoDB, Express.js, React and Node.js.'],
 export const services = [
     ['Frontend development', 'Fast, accessible interfaces in React.'],
     ['Full stack web development', 'MERN applications from database to UI.'],
