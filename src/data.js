@@ -1,5 +1,5 @@
 export const profile = { email: 'adityathakare571@gmail.com', linkedin: 'https://www.linkedin.com/in/aditya-thakare-7ba561281/', github: 'https://github.com/AdityaThakare04' }
-export const roles = ['React.js Developer', 'MERN Stack Developer', 'Data Analyst', 'Python Developer', 'Power BI Developer', 'Frontend Developer']
+export const roles = ['React.js Developer', 'Frontend Developer', 'MERN Stack Developer', 'Data Analyst', 'Python Developer', 'Power BI Developer', ]
 export const skills = {
     Frontend: { HTML5: 90, CSS3: 85, JavaScript: 80, 'React.js': 80, 'Tailwind CSS': 80, Bootstrap: 75 },
     Backend: { 'Node.js': 70, 'Express.js': 70, Python: 80,  },
